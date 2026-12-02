@@ -1,0 +1,391 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ *
+ * LogicLab Design System
+ *
+ * Default: Light + High-Contrast ("Precision Laboratory Instrument").
+ * Every combination of [data-theme="light"|"dark"] and
+ * [data-contrast="high"|"normal"] is explicitly engineered so borders,
+ * surfaces, typography, and 4-valued logic states stay unmistakable.
+ * Logic states are ALWAYS represented by colour + stroke pattern + text.
+ * ------------------------------------------------------------------ */
+
+:root,
+[data-theme="light"][data-contrast="high"] {
+  --bg: #eef2f7;
+  --panel: #ffffff;
+  --panel-2: #f1f5f9;
+  --panel-3: #e2e8f0;
+  --border: #0f172a;
+  --border-subtle: #64748b;
+  --text: #090d16;
+  --muted: #273449;
+  --accent: #0052cc;
+  --accent-ink: #ffffff;
+  --accent-soft: #dbeafe;
+  --hover: #e2ecff;
+  --canvas-bg: #fcfdff;
+  --wire-high: #007a3d;
+  --wire-low: #334155;
+  --wire-x: #b44300;
+  --wire-z: #5b21b6;
+  --ok-bg: #e6f9f0;
+  --ok-border: #047857;
+  --ok-text: #064e3b;
+  --warn-bg: #fff7e6;
+  --warn-border: #b45309;
+  --warn-text: #78350f;
+  --err-bg: #fef2f2;
+  --err-border: #b91c1c;
+  --err-text: #7f1d1d;
+  --field: #ffffff;
+  --shadow-sm: 0 1px 0 rgba(15, 23, 42, 0.14), 0 1px 3px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 10px 30px -6px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(15, 23, 42, 0.12);
+  --border-w: 1.5px;
+  color-scheme: light;
+}
+
+[data-theme="light"][data-contrast="normal"] {
+  --bg: #f1f5f9;
+  --panel: #ffffff;
+  --panel-2: #f8fafc;
+  --panel-3: #e2e8f0;
+  --border: #cbd5e1;
+  --border-subtle: #cbd5e1;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #026aa7;
+  --accent-ink: #ffffff;
+  --accent-soft: #e0f2fe;
+  --hover: #f0f7ff;
+  --canvas-bg: #f8fafc;
+  --wire-high: #0d9456;
+  --wire-low: #64748b;
+  --wire-x: #c25100;
+  --wire-z: #6d28d9;
+  --ok-bg: #ecfdf5;
+  --ok-border: #6ee7b7;
+  --ok-text: #065f46;
+  --warn-bg: #fffbeb;
+  --warn-border: #fcd34d;
+  --warn-text: #92400e;
+  --err-bg: #fef2f2;
+  --err-border: #fca5a5;
+  --err-text: #991b1b;
+  --field: #ffffff;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 12px 32px -8px rgba(15, 23, 42, 0.16);
+  --border-w: 1px;
+  color-scheme: light;
+}
+
+[data-theme="dark"][data-contrast="normal"] {
+  --bg: #070c17;
+  --panel: #0d1526;
+  --panel-2: #131f36;
+  --panel-3: #1c2c4c;
+  --border: #233454;
+  --border-subtle: #233454;
+  --text: #eef3ff;
+  --muted: #94a8cc;
+  --accent: #38bdf8;
+  --accent-ink: #04121f;
+  --accent-soft: rgba(56, 189, 248, 0.16);
+  --hover: #172642;
+  --canvas-bg: #090e1c;
+  --wire-high: #34d399;
+  --wire-low: #5a6f94;
+  --wire-x: #fbbf24;
+  --wire-z: #c084fc;
+  --ok-bg: rgba(52, 211, 153, 0.12);
+  --ok-border: rgba(52, 211, 153, 0.48);
+  --ok-text: #6ee7b7;
+  --warn-bg: rgba(251, 191, 36, 0.12);
+  --warn-border: rgba(251, 191, 36, 0.48);
+  --warn-text: #fcd34d;
+  --err-bg: rgba(244, 63, 94, 0.14);
+  --err-border: rgba(244, 63, 94, 0.5);
+  --err-text: #fda4af;
+  --field: #091020;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 14px 36px -8px rgba(0, 0, 0, 0.65);
+  --border-w: 1px;
+  color-scheme: dark;
+}
+
+[data-theme="dark"][data-contrast="high"] {
+  --bg: #000000;
+  --panel: #070b14;
+  --panel-2: #101829;
+  --panel-3: #1b2842;
+  --border: #cbd5e1;
+  --border-subtle: #94a3b8;
+  --text: #ffffff;
+  --muted: #e2e8f0;
+  --accent: #5ce1ff;
+  --accent-ink: #001018;
+  --accent-soft: rgba(92, 225, 255, 0.22);
+  --hover: #172540;
+  --canvas-bg: #020409;
+  --wire-high: #00ff9d;
+  --wire-low: #cbd5e1;
+  --wire-x: #ffd000;
+  --wire-z: #d8b4fe;
+  --ok-bg: rgba(0, 255, 157, 0.16);
+  --ok-border: #00ff9d;
+  --ok-text: #6effc4;
+  --warn-bg: rgba(255, 208, 0, 0.16);
+  --warn-border: #ffd000;
+  --warn-text: #ffe066;
+  --err-bg: rgba(255, 92, 119, 0.18);
+  --err-border: #ff5c77;
+  --err-text: #ff99aa;
+  --field: #050811;
+  --shadow-sm: 0 1px 0 rgba(255, 255, 255, 0.2);
+  --shadow-lg: 0 14px 36px -6px rgba(0, 0, 0, 0.85);
+  --border-w: 1.5px;
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.tabular-nums,
+code,
+pre,
+kbd {
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+/* ------------------------------- widgets ------------------------------- */
+
+@layer components {
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border: var(--border-w) solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+  border-radius: 0.45rem;
+  padding: 0.4rem 0.72rem;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  line-height: 1.15;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  transition: background-color 100ms ease, border-color 100ms ease, color 100ms ease, transform 70ms ease, box-shadow 100ms ease;
+}
+.btn:hover:not(:disabled) {
+  background: var(--hover);
+  border-color: var(--accent);
+}
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+.btn:disabled {
+  opacity: 0.42;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+.btn:focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.btn-sm {
+  padding: 0.28rem 0.55rem;
+  font-size: 0.75rem;
+  border-radius: 0.375rem;
+}
+
+.btn-icon {
+  padding: 0.32rem;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+}
+.btn-ghost:hover:not(:disabled) {
+  background: var(--hover);
+  border-color: var(--border-subtle);
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+.btn-primary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--accent) 86%, black);
+  border-color: color-mix(in srgb, var(--accent) 86%, black);
+}
+
+.btn-active {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+  font-weight: 700;
+}
+
+.btn-danger {
+  color: var(--err-text);
+  border-color: var(--err-border);
+  background: var(--err-bg);
+}
+.btn-danger:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--err-bg) 75%, var(--err-border));
+  border-color: var(--err-border);
+  color: var(--err-text);
+}
+
+.input {
+  width: 100%;
+  border: var(--border-w) solid var(--border);
+  background: var(--field);
+  color: var(--text);
+  border-radius: 0.42rem;
+  padding: 0.38rem 0.6rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  outline: none;
+  transition: border-color 100ms ease, box-shadow 100ms ease;
+}
+.input::placeholder {
+  color: var(--muted);
+  opacity: 0.78;
+}
+.input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 24%, transparent);
+}
+
+.panel {
+  background: var(--panel);
+  border: var(--border-w) solid var(--border);
+}
+
+.card {
+  background: var(--panel);
+  border: var(--border-w) solid var(--border);
+  border-radius: 0.65rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border: 1px solid var(--border-subtle);
+  background: var(--panel-2);
+  color: var(--text);
+  border-radius: 0.3rem;
+  padding: 0.1rem 0.4rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.3rem;
+  border: 1px solid var(--border);
+  border-bottom-width: 2px;
+  background: var(--panel-2);
+  border-radius: 0.25rem;
+  padding: 0.05rem 0.32rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: var(--text);
+}
+}
+
+/* ------------------------------ scrollbars ----------------------------- */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-subtle) transparent;
+}
+*::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+  background-clip: content-box;
+}
+
+/* ---------------------------- accessibility ---------------------------- */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Comfortable touch targets on phones and tablets (WCAG 2.5.8). */
+@media (pointer: coarse) {
+  .btn-sm {
+    min-height: 2.25rem;
+    min-width: 2.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes vlab-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.pulse {
+  animation: vlab-pulse 1.4s ease-in-out infinite;
+}
